@@ -4,5 +4,8 @@ jobs:
   ci-job:
     runs-on: ubuntu-latest
     steps:
-      - name: 
+      - name: checkout
+        uses: actions/checout@v4
+      - name: use-action
+        uses: actions/arif511basha/ci-action@main
   
