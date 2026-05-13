@@ -7,5 +7,5 @@ jobs:
       - name: checkout
         uses: actions/checout@v4
       - name: use-action
-        uses: actions/arif511basha/ci-action@main
+        uses: arif511basha/ci-action@main
   
